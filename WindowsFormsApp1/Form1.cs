@@ -25,9 +25,11 @@ namespace WindowsFormsApp1
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            
         }
 
+
+        //TODO: 2 after rename add other events
         private void button11_Click(object sender, EventArgs e)
         {
             Button b = (Button)sender;

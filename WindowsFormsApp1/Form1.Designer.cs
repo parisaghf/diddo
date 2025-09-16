@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            //TODO: 1: Rename to clear Name like txtNum1
+
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
